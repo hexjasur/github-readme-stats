@@ -19,7 +19,7 @@
   </a>
   <br />
   <br />
-  <a href="https://vercel.com?utm\_source=github\_readme\_stats\_team\&utm\_campaign=oss">
+  <a href="https://vercel.com?utm\_source=github\_readme\_stats\_team&utm\_campaign=oss">
     <img src="./powered-by-vercel.svg"/>
   </a>
 </p>
@@ -184,8 +184,8 @@ You can look at a preview for [all available themes](themes/README.md) or checko
 
 #### Responsive Card Theme
 
-[![hexjasur's GitHub stats-Dark](https://github-readme-stats-seven-khaki-85.vercel.app/api?username=hexjasur\&show_icons=true\&theme=dark#gh-dark-mode-only)](https://github.com/hexjasur/github-readme-stats#responsive-card-theme#gh-dark-mode-only)
-[![hexjasur's GitHub stats-Light](https://github-readme-stats-seven-khaki-85.vercel.app/api?username=hexjasur\&show_icons=true\&theme=default#gh-light-mode-only)](https://github.com/hexjasur/github-readme-stats#responsive-card-theme#gh-light-mode-only)
+[![hexjasur's GitHub stats-Dark](https://github-readme-stats-seven-khaki-85.vercel.app/api?username=hexjasur&show_icons=true&theme=dark#gh-dark-mode-only)](https://github.com/hexjasur/github-readme-stats#responsive-card-theme#gh-dark-mode-only)
+[![hexjasur's GitHub stats-Light](https://github-readme-stats-seven-khaki-85.vercel.app/api?username=hexjasur&show_icons=true&theme=default#gh-light-mode-only)](https://github.com/hexjasur/github-readme-stats#responsive-card-theme#gh-light-mode-only)
 
 Since GitHub will re-upload the cards and serve them from their [CDN](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-anonymized-urls), we can not infer the browser/GitHub theme on the server side. There are, however, four methods you can use to create dynamics themes on the client side.
 
@@ -200,7 +200,7 @@ We have included a `transparent` theme that has a transparent background. This t
 <details>
 <summary>:eyes: Show example</summary>
 
-![hexjasur's GitHub stats](https://github-readme-stats-seven-khaki-85.vercel.app/api?username=hexjasur\&show_icons=true\&theme=transparent)
+![hexjasur's GitHub stats](https://github-readme-stats-seven-khaki-85.vercel.app/api?username=hexjasur&show_icons=true&theme=transparent)
 
 </details>
 
@@ -215,7 +215,7 @@ You can use the `bg_color` parameter to make any of [the available themes](theme
 <details>
 <summary>:eyes: Show example</summary>
 
-![hexjasur's GitHub stats](https://github-readme-stats-seven-khaki-85.vercel.app/api?username=hexjasur\&show_icons=true\&bg_color=00000000)
+![hexjasur's GitHub stats](https://github-readme-stats-seven-khaki-85.vercel.app/api?username=hexjasur&show_icons=true&bg_color=00000000)
 
 </details>
 
@@ -231,8 +231,8 @@ You can use [GitHub's theme context](https://github.blog/changelog/2021-11-24-sp
 <details>
 <summary>:eyes: Show example</summary>
 
-[![hexjasur's GitHub stats-Dark](https://github-readme-stats-seven-khaki-85.vercel.app/api?username=hexjasur\&show_icons=true\&theme=dark#gh-dark-mode-only)](https://github.com/hexjasur/github-readme-stats#gh-dark-mode-only)
-[![hexjasur's GitHub stats-Light](https://github-readme-stats-seven-khaki-85.vercel.app/api?username=hexjasur\&show_icons=true\&theme=default#gh-light-mode-only)](https://github.com/hexjasur/github-readme-stats#gh-light-mode-only)
+[![hexjasur's GitHub stats-Dark](https://github-readme-stats-seven-khaki-85.vercel.app/api?username=hexjasur&show_icons=true&theme=dark#gh-dark-mode-only)](https://github.com/hexjasur/github-readme-stats#gh-dark-mode-only)
+[![hexjasur's GitHub stats-Light](https://github-readme-stats-seven-khaki-85.vercel.app/api?username=hexjasur&show_icons=true&theme=default#gh-light-mode-only)](https://github.com/hexjasur/github-readme-stats#gh-light-mode-only)
 
 </details>
 
@@ -436,11 +436,11 @@ You can customize the appearance and behavior of the pinned repository card usin
 
 ### Demo
 
-![Readme Card](https://github-readme-stats-seven-khaki-85.vercel.app/api/pin/?username=hexjasur\&repo=github-readme-stats)
+![Readme Card](https://github-readme-stats-seven-khaki-85.vercel.app/api/pin/?username=hexjasur&repo=github-readme-stats)
 
 Use `show_owner` query option to include the repo's owner username
 
-![Readme Card](https://github-readme-stats-seven-khaki-85.vercel.app/api/pin/?username=hexjasur\&repo=github-readme-stats\&show_owner=true)
+![Readme Card](https://github-readme-stats-seven-khaki-85.vercel.app/api/pin/?username=hexjasur&repo=github-readme-stats&show_owner=true)
 
 # GitHub Gist Pins
 
@@ -470,7 +470,7 @@ You can customize the appearance and behavior of the gist card using the [common
 
 Use `show_owner` query option to include the gist's owner username
 
-![Gist Card](https://github-readme-stats-seven-khaki-85.vercel.app/api/gist?id=bbfce31e0217a3689c8d961a356cb10d\&show_owner=true)
+![Gist Card](https://github-readme-stats-seven-khaki-85.vercel.app/api/gist?id=bbfce31e0217a3689c8d961a356cb10d&show_owner=true)
 
 # Top Languages Card
 
@@ -632,28 +632,28 @@ You can use the `&stats_format=bytes` option to display the stats in bytes inste
 
 *   Compact layout
 
-![Top Langs](https://github-readme-stats-seven-khaki-85.vercel.app/api/top-langs/?username=hexjasur\&layout=compact)
+![Top Langs](https://github-readme-stats-seven-khaki-85.vercel.app/api/top-langs/?username=hexjasur&layout=compact)
 
 *   Donut Chart layout
 
-[![Top Langs](https://github-readme-stats-seven-khaki-85.vercel.app/api/top-langs/?username=hexjasur\&layout=donut)](https://github.com/hexjasur/github-readme-stats)
+[![Top Langs](https://github-readme-stats-seven-khaki-85.vercel.app/api/top-langs/?username=hexjasur&layout=donut)](https://github.com/hexjasur/github-readme-stats)
 
 *   Donut Vertical Chart layout
 
-[![Top Langs](https://github-readme-stats-seven-khaki-85.vercel.app/api/top-langs/?username=hexjasur\&layout=donut-vertical)](https://github.com/hexjasur/github-readme-stats)
+[![Top Langs](https://github-readme-stats-seven-khaki-85.vercel.app/api/top-langs/?username=hexjasur&layout=donut-vertical)](https://github.com/hexjasur/github-readme-stats)
 
 *   Pie Chart layout
 
-[![Top Langs](https://github-readme-stats-seven-khaki-85.vercel.app/api/top-langs/?username=hexjasur\&layout=pie)](https://github.com/hexjasur/github-readme-stats)
+[![Top Langs](https://github-readme-stats-seven-khaki-85.vercel.app/api/top-langs/?username=hexjasur&layout=pie)](https://github.com/hexjasur/github-readme-stats)
 
 *   Hidden progress bars
 
-![Top Langs](https://github-readme-stats-seven-khaki-85.vercel.app/api/top-langs/?username=hexjasur\&hide_progress=true)
+![Top Langs](https://github-readme-stats-seven-khaki-85.vercel.app/api/top-langs/?username=hexjasur&hide_progress=true)
 
 
 *  Display bytes instead of percentage
 
-![Top Langs](https://github-readme-stats-seven-khaki-85.vercel.app/api/top-langs/?username=hexjasur\&stats_format=bytes)
+![Top Langs](https://github-readme-stats-seven-khaki-85.vercel.app/api/top-langs/?username=hexjasur&stats_format=bytes)
 
 # WakaTime Stats Card
 
@@ -703,11 +703,11 @@ Custom title should be URI-escaped, as specified in [Percent Encoding](https://e
 
 ![Harlok's WakaTime stats](https://github-readme-stats-seven-khaki-85.vercel.app/api/wakatime?username=ffflabs)
 
-![Harlok's WakaTime stats](https://github-readme-stats-seven-khaki-85.vercel.app/api/wakatime?username=ffflabs\&hide_progress=true)
+![Harlok's WakaTime stats](https://github-readme-stats-seven-khaki-85.vercel.app/api/wakatime?username=ffflabs&hide_progress=true)
 
 *   Compact layout
 
-![Harlok's WakaTime stats](https://github-readme-stats-seven-khaki-85.vercel.app/api/wakatime?username=ffflabs\&layout=compact)
+![Harlok's WakaTime stats](https://github-readme-stats-seven-khaki-85.vercel.app/api/wakatime?username=ffflabs&layout=compact)
 
 ***
 
@@ -719,53 +719,53 @@ Custom title should be URI-escaped, as specified in [Percent Encoding](https://e
 
 *   Hiding specific stats
 
-![hexjasur's GitHub stats](https://github-readme-stats-seven-khaki-85.vercel.app/api?username=hexjasur\&hide=contribs,issues)
+![hexjasur's GitHub stats](https://github-readme-stats-seven-khaki-85.vercel.app/api?username=hexjasur&hide=contribs,issues)
 
 *   Showing additional stats
 
-![hexjasur's GitHub stats](https://github-readme-stats-seven-khaki-85.vercel.app/api?username=hexjasur\&show_icons=true\&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage)
+![hexjasur's GitHub stats](https://github-readme-stats-seven-khaki-85.vercel.app/api?username=hexjasur&show_icons=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage)
 
 *   Showing icons
 
-![hexjasur's GitHub stats](https://github-readme-stats-seven-khaki-85.vercel.app/api?username=hexjasur\&hide=issues\&show_icons=true)
+![hexjasur's GitHub stats](https://github-readme-stats-seven-khaki-85.vercel.app/api?username=hexjasur&hide=issues&show_icons=true)
 
 *   Shows GitHub logo instead rank level
 
-![hexjasur's GitHub stats](https://github-readme-stats-seven-khaki-85.vercel.app/api?username=hexjasur\&rank_icon=github)
+![hexjasur's GitHub stats](https://github-readme-stats-seven-khaki-85.vercel.app/api?username=hexjasur&rank_icon=github)
 
 *   Shows user rank percentile instead of rank level
 
-![hexjasur's GitHub stats](https://github-readme-stats-seven-khaki-85.vercel.app/api?username=hexjasur\&rank_icon=percentile)
+![hexjasur's GitHub stats](https://github-readme-stats-seven-khaki-85.vercel.app/api?username=hexjasur&rank_icon=percentile)
 
 *   Customize Border Color
 
-![hexjasur's GitHub stats](https://github-readme-stats-seven-khaki-85.vercel.app/api?username=hexjasur\&border_color=2e4058)
+![hexjasur's GitHub stats](https://github-readme-stats-seven-khaki-85.vercel.app/api?username=hexjasur&border_color=2e4058)
 
 *   Include All Commits
 
-![hexjasur's GitHub stats](https://github-readme-stats-seven-khaki-85.vercel.app/api?username=hexjasur\&include_all_commits=true)
+![hexjasur's GitHub stats](https://github-readme-stats-seven-khaki-85.vercel.app/api?username=hexjasur&include_all_commits=true)
 
 *   Themes
 
 Choose from any of the [default themes](#themes)
 
-![hexjasur's GitHub stats](https://github-readme-stats-seven-khaki-85.vercel.app/api?username=hexjasur\&show_icons=true\&theme=radical)
+![hexjasur's GitHub stats](https://github-readme-stats-seven-khaki-85.vercel.app/api?username=hexjasur&show_icons=true&theme=radical)
 
 *   Gradient
 
-![hexjasur's GitHub stats](https://github-readme-stats-seven-khaki-85.vercel.app/api?username=hexjasur\&bg_color=30,e96443,904e95\&title_color=fff\&text_color=fff)
+![hexjasur's GitHub stats](https://github-readme-stats-seven-khaki-85.vercel.app/api?username=hexjasur&bg_color=30,e96443,904e95&title_color=fff&text_color=fff)
 
 *   Customizing stats card
 
-![hexjasur's GitHub stats](https://github-readme-stats-seven-khaki-85.vercel.app/api/?username=hexjasur\&show_icons=true\&title_color=fff\&icon_color=79ff97\&text_color=9f9f9f\&bg_color=151515)
+![hexjasur's GitHub stats](https://github-readme-stats-seven-khaki-85.vercel.app/api/?username=hexjasur&show_icons=true&title_color=fff&icon_color=79ff97&text_color=9f9f9f&bg_color=151515)
 
 *   Setting card locale
 
-![hexjasur's GitHub stats](https://github-readme-stats-seven-khaki-85.vercel.app/api/?username=hexjasur\&locale=es)
+![hexjasur's GitHub stats](https://github-readme-stats-seven-khaki-85.vercel.app/api/?username=hexjasur&locale=es)
 
 *   Customizing repo card
 
-![Customized Card](https://github-readme-stats-seven-khaki-85.vercel.app/api/pin?username=hexjasur\&repo=github-readme-stats\&title_color=fff\&icon_color=f9f9f9\&text_color=9f9f9f\&bg_color=151515)
+![Customized Card](https://github-readme-stats-seven-khaki-85.vercel.app/api/pin?username=hexjasur&repo=github-readme-stats&title_color=fff&icon_color=f9f9f9&text_color=9f9f9f&bg_color=151515)
 
 *   Gist card
 
@@ -1053,7 +1053,7 @@ Thanks! :heart:
 
 ***
 
-[![https://vercel.com?utm\_source=github\_readme\_stats\_team\&utm\_campaign=oss](powered-by-vercel.svg)](https://vercel.com?utm_source=github_readme_stats_team\&utm_campaign=oss)
+[![https://vercel.com?utm\_source=github\_readme\_stats\_team&utm\_campaign=oss](powered-by-vercel.svg)](https://vercel.com?utm_source=github_readme_stats_team&utm_campaign=oss)
 
 Contributions are welcome! <3
 
