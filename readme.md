@@ -26,7 +26,7 @@
 
 <p align="center">Love the project? Please consider <a href="https://www.paypal.me/anuraghazra">donating</a> to support the original creator!</p>
 
-> Based on [github-readme-stats](https://github.com/hexjasur/github-readme-stats) by [Anurag Hazra](https://github.com/anuraghazra), used under the [MIT License](./LICENSE).
+> Based on [github-readme-stats](https://github.com/anuraghazra/github-readme-stats) by [Anurag Hazra](https://github.com/anuraghazra), used under the [MIT License](./LICENSE).
 
 <p align="center">
   <a href="#all-demos">View Demo</a>
